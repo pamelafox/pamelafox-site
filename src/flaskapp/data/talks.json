@@ -1,5 +1,18 @@
 [
   {
+    "title": "Multimodal MCP servers with images and apps",
+    "date": "2026-12-02T05:00:00.000Z",
+    "description": "MCP servers can return more than just text! I demoed a FastMCP server that searches my closet photos with Foundry IQ hybrid search and generates outfit ideas with MAI-Image-2.7, then walked through every protocol message behind it: stateless client-server discovery, tools that return image content, tools that render interactive MCP Apps, the three ways an App can talk back to the host and server, and how to choose between content, structuredContent, and _meta for tool results.",
+    "thumbnail": "https://i.ytimg.com/vi/inaQ6_VU6rc/hqdefault.jpg",
+    "slides": "https://pamelafox.github.io/my-py-talks/mcp-images-apps/",
+    "code": "https://github.com/Azure-Samples/image-search-aisearch",
+    "video": "https://www.youtube.com/watch?v=inaQ6_VU6rc",
+    "tags": "ai, mcp, python, azure",
+    "location": "FastMCP Meetup @ GitHub HQ (San Francisco)",
+    "cospeakers": null,
+    "include": "yes"
+  },
+  {
     "title": "Foundry IQ: Hands-on with knowledge graphs and agentic retrieval (Lab)",
     "date": "2026-11-20T05:00:00.000Z",
     "description": "Use Foundry IQ to build a graph-enhanced knowledge base for agentic retrieval. Use the graph toolkit to propose and review an ontology, then extract entities and relationships from your documents to create an enterprise knowledge graph. Build an agent that combines graph retrieval with hybrid search to answer multi-hop questions, uncover connections across documents, and ground its responses in source evidence.",
