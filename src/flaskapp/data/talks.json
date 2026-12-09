@@ -1,5 +1,19 @@
 [
   {
+    "title": "Build your first MCP server in Python (Workshop)",
+    "date": "2026-12-07T05:00:00.000Z",
+    "description": "A 3-hour hands-on workshop where we went from \"what is an agent?\" to a working MCP server built with FastMCP. We connected GitHub Copilot and Claude Code to existing MCP servers, wrote and tested our own tools with MCP Inspector and MCPJam, added an MCP App UI and elicitation-based confirmation, and wrote an agent skill that's served directly from the MCP server.",
+    "thumbnail": "https://i.ytimg.com/vi/4Meenyw1rDw/hqdefault.jpg",
+    "slides": "https://pamelafox.github.io/python-mcp-workshop/",
+    "code": "https://github.com/pamelafox/python-mcp-workshop",
+    "video": "https://www.youtube.com/watch?v=4Meenyw1rDw",
+    "writeup": "https://github.com/pamelafox/presentation-writeups/blob/main/presentations/pyladies-mcp-workshop/outputs/writeup.md",
+    "tags": "python, mcp, ai",
+    "location": "PyLadiesCon 2026 (Online)",
+    "cospeakers": null,
+    "include": "yes"
+  },
+  {
     "title": "Multimodal MCP servers with images and apps",
     "date": "2026-12-02T05:00:00.000Z",
     "description": "MCP servers can return more than just text! I demoed a FastMCP server that searches my closet photos with Foundry IQ hybrid search and generates outfit ideas with MAI-Image-2.7, then walked through every protocol message behind it: stateless client-server discovery, tools that return image content, tools that render interactive MCP Apps, the three ways an App can talk back to the host and server, and how to choose between content, structuredContent, and _meta for tool results.",
